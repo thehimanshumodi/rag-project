@@ -1,0 +1,45 @@
+AI BASICS - SAMPLE DATA
+
+1.  What is Artificial Intelligence (AI)? Artificial Intelligence is the
+    simulation of human intelligence in machines that are programmed to
+    think and learn like humans.
+
+2.  Types of AI
+
+-   Narrow AI: Designed for specific tasks (e.g., chatbots,
+    recommendation systems)
+-   General AI: Can perform any intellectual task like a human (still
+    theoretical)
+-   Super AI: Surpasses human intelligence (hypothetical)
+
+3.  Machine Learning (ML) Machine Learning is a subset of AI that allows
+    systems to learn from data and improve over time without being
+    explicitly programmed.
+
+4.  Deep Learning Deep Learning is a subset of ML that uses neural
+    networks with many layers to analyze complex patterns in data.
+
+5.  Key Concepts
+
+-   Dataset
+-   Features
+-   Labels
+-   Training and Testing
+-   Overfitting and Underfitting
+
+6.  Common Applications of AI
+
+-   Chatbots
+-   Self-driving cars
+-   Recommendation systems
+-   Image recognition
+-   Natural language processing
+
+7.  What are Embeddings? Embeddings convert text or data into numerical
+    vectors so that machines can understand semantic meaning.
+
+8.  What is RAG? RAG (Retrieval-Augmented Generation) combines a
+    retriever (vector search) with a language model to generate accurate
+    and context-aware responses.
+
+End of Sample AI Basics Data

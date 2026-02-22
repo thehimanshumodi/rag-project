@@ -1,0 +1,4 @@
+ML Intro
+Machine Learning (ML) in the context of text refers to the application of algorithms and statistical models to analyze, understand, and derive insights from textual data.  It is widely used in tasks like text classification, sentiment analysis, spam detection, and language generation.  For example, ML models can classify emails as spam or not, categorize customer feedback, or generate human-like text responses using large language models. 
+
+A common workflow involves preprocessing text—cleaning it by removing HTML tags, punctuation, and stopwords—followed by feature extraction using techniques like Bag-of-Words (BoW), TF-IDF, or word embeddings.  These features are then fed into algorithms such as Naive Bayes, Support Vector Machines (SVM), or neural networks for training and prediction.
